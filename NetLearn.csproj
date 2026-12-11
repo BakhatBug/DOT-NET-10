@@ -1,0 +1,19 @@
+﻿<!-- The Web SDK supplies the ASP.NET Core build setup for this HTTP API. -->
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <!-- Compile against the .NET 10 platform. -->
+    <TargetFramework>net10.0</TargetFramework>
+    <!-- Import common framework namespaces automatically in C# files. -->
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Ask the compiler to help detect places where a value could be null. -->
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.16">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.16" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,15 @@
+## .NET build output
+bin/
+obj/
+
+## Local SDK and NuGet caches
+.dotnet-home/
+
+## IDE files
+.vs/
+.vscode/
+
+## Local SQLite database files
+*.db
+*.db-shm
+*.db-wal
