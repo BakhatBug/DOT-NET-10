@@ -11,7 +11,7 @@ public sealed class WorkItem
 
     public WorkItem(string title, bool isComplete = false)
     {
-        Title = title;
+        Title = NormalizeTitle(title);
         IsComplete = isComplete;
     }
 
@@ -24,7 +24,21 @@ public sealed class WorkItem
     // Keep edits behind a method so callers change the entity through one clear operation.
     public void Update(string title, bool isComplete)
     {
-        Title = title;
+        var normalizedTitle = NormalizeTitle(title);
+        Title = normalizedTitle;
         IsComplete = isComplete;
+    }
+
+    private static string NormalizeTitle(string title)
+    {
+        ArgumentNullException.ThrowIfNull(title);
+
+        var normalizedTitle = title.Trim();
+        if (normalizedTitle.Length == 0)
+        {
+            throw new ArgumentException("Title cannot be empty or whitespace.", nameof(title));
+        }
+
+        return normalizedTitle;
     }
 }

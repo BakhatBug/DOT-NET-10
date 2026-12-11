@@ -6,6 +6,14 @@ A learning project built with ASP.NET Core, Entity Framework Core, and SQLite. I
 
 - .NET 10 SDK
 
+## Run tests
+
+From this directory, run the focused WorkItem tests:
+
+```sh
+dotnet test tests/NetLearn.Tests/NetLearn.Tests.csproj
+```
+
 ## Run locally
 
 From this directory, restore the local Entity Framework tool and NuGet packages, create the SQLite schema, and start the API:
